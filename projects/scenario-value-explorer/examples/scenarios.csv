@@ -1,0 +1,9 @@
+scenario,alternative,cost,benefit
+S1,Alpha,10,3
+S1,Beta,15,5
+S2,Alpha,12,5
+S2,Beta,18,6
+S3,Alpha,8,4
+S3,Beta,16,7
+S4,Alpha,11,4
+S4,Beta,14,4
