@@ -1,0 +1,4 @@
+from_wave,to_wave,retained,absent_next,added,retention
+W1,W2,3,1,1,0.75
+W2,W3,2,2,1,0.5
+W3,W4,2,1,2,0.6666666666666666
